@@ -1,5 +1,4 @@
-#mapping emotion => text 
-
+# src/responses.py
 
 RESPONSES = {
     "happy": "I'm glad you're feeling good! 😊",
